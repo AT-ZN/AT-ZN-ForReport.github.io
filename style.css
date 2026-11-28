@@ -31,10 +31,8 @@ body {
 }
 
 .screen-wrapper {
-  position: relative;
   width: 100%;
   max-width: 600px;
-  aspect-ratio: 3 / 2; /* 600:400 と同じ比率 */
   margin: 0 auto;
   border-radius: 10px;
   overflow: hidden;
@@ -45,9 +43,7 @@ body {
 .screen-wrapper iframe {
   display: block;
   width: 100%;
-  height: 100%;
-  border: none;
-  transform: none;
+  height: 400px;
 }
 
 .monitor-controls {

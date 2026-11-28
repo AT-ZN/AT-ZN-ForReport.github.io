@@ -43,7 +43,8 @@ body {
 .screen-wrapper iframe {
   display: block;
   width: 100%;
-  height: 400px;
+  height: 460px;
+  border: none;
 }
 
 .monitor-controls {

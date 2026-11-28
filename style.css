@@ -31,8 +31,10 @@ body {
 }
 
 .screen-wrapper {
+  position: relative;
   width: 100%;
   max-width: 600px;
+  height: 400px; /* モニター画面の高さに合わせる */
   margin: 0 auto;
   border-radius: 10px;
   overflow: hidden;
@@ -43,8 +45,10 @@ body {
 .screen-wrapper iframe {
   display: block;
   width: 100%;
-  height: 500px;
+  height: 100%;
   border: none;
+  transform: scale(1.12);
+  transform-origin: center center;
 }
 
 .monitor-controls {

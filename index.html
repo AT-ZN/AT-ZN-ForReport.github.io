@@ -5,7 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>AT-ZNの提出用</title>
   </head>
-  <body>
-    <h1>AT-ZN</h1>
-  </body>
+<body>
+  <main class="stage">
+    <section class="monitor-frame" aria-label="DVDスクリーンセーバー">
+      <div class="screen-wrapper">
+        <iframe src="https://openprocessing.org/sketch/3072900/embed/" width="600" height="400" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="monitor-controls">
+        <span class="power-lamp" aria-hidden="true"></span>
+        <span class="label">VIDEO-1</span>
+      </div>
+    </section>
+
+    <p id="chill-message" class="vibe-note"></p>
+  </main>
+
+  <script>
+    const chillMessages = [
+      "忙しさは一旦忘れても良いんじゃない？",
+      "まだ角には当たらないみたい。もう少しだけ眺めていようか。",
+      "深夜の部屋でぼんやり見ているような、そんな時間。",
+      "急がなくても、画面の端っこにはいつか着くから。",
+      "今日はもう、肩の力を抜いて画面を見ていよう。",
+      "考えすぎるのは少しお休み。等速でいくくらいがちょうどいい。"
+    ];
+
+    const randomIndex = Math.floor(Math.random() * chillMessages.length);
+    document.getElementById("chill-message").textContent = chillMessages[randomIndex];
+  </script>
+</body>
 </html>

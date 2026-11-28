@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #090b10;
+  color: #dce3f2;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+  padding: 24px 16px;
+}
+
+.stage {
+  width: 100%;
+  max-width: 680px;
+  text-align: center;
+}
+
+/* ブラウン管モニター風の枠 */
+.monitor-frame {
+  background: linear-gradient(145deg, #232733, #151821);
+  border: 2px solid #343a4d;
+  border-radius: 18px;
+  padding: 20px 20px 14px;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.72), 0 0 24px rgba(60, 100, 200, 0.12);
+}
+
+.screen-wrapper {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 3px solid #05070c;
+  background-color: #0a0e1c;
+}
+
+.screen-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+}
+
+.monitor-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  max-width: 600px;
+  margin: 10px auto 0;
+  font-size: 0.75rem;
+  color: #8b96b2;
+  letter-spacing: 0.12em;
+}
+
+.power-lamp {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #38e57c;
+  box-shadow: 0 0 8px #38e57c;
+}
+
+/* ランダム表示される一言 */
+.vibe-note {
+  margin-top: 24px;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  color: #9ba7c4;
+}
